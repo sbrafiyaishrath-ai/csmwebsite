@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <nav class="navbar navbar-expand-lg navbar-light fix-top nav">
+        <a class="navbar-brand" href="#">
+            <div class="row justify-content-center">
+                <div class="col-md-6 nav-icon">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr7DRqMxI1qOpE5J9VfmcsmrOL9wFpD_zAEc_qyf2UAg&s=10" class="nav-image" />
+                </div>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav nav-elements ml-auto">
+                <a class="nav-link active" href="#" id="sectionhomepage">Home </a>
+                <a class="nav-link active" href="#" id="sectionaboutus">About us</a>
+                <a class="nav-link active" href="#" id="sectionfaculty">Faculty</a>
+                <a class="nav-link active" href="#" id="sectionclubs">Clubs</a>
+                <a class="nav-link active" href="#" id="sectioncontactus"> Contact us </a>
+            </div>
+        </div>
+    </nav>
+    <div class="home-page-bg-container d-flex flex-column justify-content-end">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6">
+
+                    <h1 class="home-heading">
+                        Empowering future innovators in CSM
+                    </h1>
+                    <p class="home-p"> Explore our department, meet expert faculty and prepare for successful career in AIML </p>
+                    <button class="home-button" onclick=("display('sectionexploreus')"> Explore now </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="about-section pt-5 pb-5" id="sectionaboutus">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 text-center">
+                    <h1 class="about-heading">About Our Department</h1>
+                    <p class="about-description">
+                        The Department of Computer Science and Machine Learning (CSM)
+                        provides quality education in Artificial Intelligence, Machine
+                        Learning, Data Science, and Software Development. Our goal is
+                        to develop innovative thinkers and industry-ready professionals.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <div class="about-card text-center">
+                        <i class="fa-solid fa-graduation-cap about-icon "></i>
+                        <h3 class="card-heading">Quality Education</h3>
+                        <p class="card-text">
+                            Industry-oriented learning with practical knowledge.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <div class="about-card text-center">
+                        <i class="fa-solid fa-brain about-icon"></i>
+                        <h3 class="card-heading">Innovation</h3>
+                        <p class="card-text">
+                            Encourage creativity, research and project development.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+                    <div class="about-card text-center">
+                        <i class="fa-solid fa-arrow-trend-up about-icon"></i>
+                        <h3 class="card-heading">Career Growth</h3>
+                        <p class="card-text">
+                            Placement training, internships and career guidance.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="faculty-section pt-5 pb-5" id="faculty">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 text-center">
+                    <h1 class="faculty-heading">Our Faculty</h1>
+                    <p class="faculty-description">
+                        Meet our experienced faculty members who guide students towards academic excellence and innovation.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="faculty-card text-center">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQKjeHuVMh9kcD5kb9_eMVeOEprwDZsctdDIabU3vMCdgp0oSeieoZJZg&s=10" class="faculty-image" />
+                        <h1 class="faculty-name"> Dr.P.ChitraLingappa </h1>
+                        <p class="faculty-role">Professor & Head of Department</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="faculty-card text-center">
+                        <img src="https://lh3.googleusercontent.com/sitesv/AG8ngQVo7D_UngUfe0WGNFoQklo1PWgIHy5IHoFNDolH6sCQpABgoA2Bf5Wckgyf5llwsYbX6m2auk7fZ9tKSslgEEoIOlylqet3vI9DONqCMmPyYYFUhHQrk1vNOtsQBuUST0s3Dc7ps68kgoC2cI2DJMzkpgB2Ygxv5XW40h1on-iENFaTtpbxRRtXgsfF-OcWVkav6GFZNRea31w1Hiuvq9y5CmKsV2Qie8Dt2Fyb=w1280" class="faculty-image text-align: right" />
+                        <h1 class="faculty-name">Dr.A.Kiran Kumar</h1>
+                        <p class="faculty-role">Associate Professor (AI & ML)</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="faculty-card text-center">
+                        <img src="https://lh3.googleusercontent.com/sitesv/AG8ngQVnp5RnW-rwHRy77nDSVDMuIM6LH-urzP67p6vV-A8TcAx6Jl3E0OEr6IWHlGpWU6dmtllEMS1ua0KIvEcqkYnT78Kdnuy-BNRLVANiGdetYEeydFUGUKsxo_sagP0GiswUxBF-7fxoqt0mWXGaBOnIpEyX__3eimTtPhAxQFNiNttNkjG6Y9bxbeexSHbXluZa07C_EPX9tXhyxaXuOMJ4mhXeOBj4T2fQuigJgQM=w1280" class="faculty-image" />
+                        <h1 class="faculty-name">Mr. B. Vijaya Bhaskar Reddy</h1>
+                        <p class="faculty-role">Assistant Professor</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="clubs-section pt-5 pb-5" id="clubs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="clubs-heading">Our Clubs</h1>
+                    <p class="clubs-description">
+                        Explore the student clubs that help you build technical skills and prepare for your future career.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="club-card text-center">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2KXuV8Pve52XcLRnxKUyZnUbML52BnhlQJzMD9bmYon59i2GimkyKlW5&s=10" class="club-logo" />
+                        <h3 class="club-name">AWS Cloud Club</h3>
+                        <p class="club-text">
+                            Learn cloud computing, AWS services, hands-on workshops,
+                            certifications, and real-world cloud projects.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="club-card text-center">
+                        <img src="https://s3-media0.fl.yelpcdn.com/bphoto/Qfk9hQ5_m655DFRA1SvEAA/l.jpg" class="club-logo" />
+                        <h3 class="club-name">McCarthy Club</h3>
+                        <p class="club-text">
+                            Enhance your communication, leadership, teamwork,
+                            and professional development through various activities.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="contact-section pt-5 pb-5" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="contact-heading">Contact Us</h1>
+                    <p class="contact-description">
+                        We'd love to hear from you. Feel free to contact the CSM Department.
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="contact-card">
+                        <h3 class="contact-subheading">Department Details</h3>
+
+                        <p class="contact-info">
+                            <i class="fa-solid fa-location-crosshairs"></i><br>
+                            SRIT College, Rotaruputam, Anantapur, Andhra Pradesh
+                        </p>
+
+                        <p class="contact-info">
+                            <i class="fa-solid fa-phone"></i><br>
+                            +91 9849913200
+                        </p>
+
+                        <p class="contact-info">
+                            <i class="fa-regular fa-envelope"></i><br>
+                            csm@srit.ac.in
+                        </p>
+
+                        <p class="contact-info">
+                            <i class="fa-solid fa-clock"></i><br>
+                            Monday - Friday<br>
+                            9:00 AM - 4:30 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
